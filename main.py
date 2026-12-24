@@ -1,6 +1,6 @@
 import os
 
-LINE = "Alex. Dry since 2:39. Refill by 3:04 or I submit my stain ring as your performance review: 'mostly circles, no follow-through.'"
+LINE = "Alex. Dry since 11:39. Refill by 3:04 or I submit my stain ring as your performance review: 'mostly circles, no follow-through.'"
 LIMIT = 159
 
 assert len(LINE) <= LIMIT, f"line too long: {len(LINE)} > {LIMIT}"
