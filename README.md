@@ -10,6 +10,10 @@
 
 The mug texts like a manager building a paper trail. It opens with a name, logs the exact minute it went dry, and sets an oddly precise 3:04 deadline instead of a round 3:00 — bureaucratic specificity is the joke's engine. Then it weaponises the one piece of physical evidence it has: the stain ring becomes a performance review, and "mostly circles, no follow-through" insults Alex's whole work pattern, not just the empty mug. Thirst, timestamp, ultimatum, and a verdict that doubles as a character judgement, all in one text.
 
+## Tournament note
+
+Other angles considered: the mug threatening to resign (classic office-object strike, too familiar); the mug drafting a farewell letter to the kitchen (dramatic, but no time pressure); the mug envying a coworker's always-full mug (jealousy without an ultimatum); the mug threatening to leak in an important meeting (makes the mug the villain, not the victim); the mug pleading like a coffee advert (sweet, no comic teeth); and the mug counting its last drops like a bomb timer (strong image, generic payoff). The final line wins on the proven pattern: a name up front, exact timestamps — dry since 2:39, refill by the oddly specific 3:04 — and the stain ring submitted as a performance review, so the physical evidence of neglect becomes the verdict: "mostly circles, no follow-through."
+
 ## Run
 
 ```bash
